@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+# Ignore large datasets
+data/*.tar.gz
+data/*.zip
+data/*.pkl
+*.pt
+*.pth
